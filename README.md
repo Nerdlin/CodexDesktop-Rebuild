@@ -1,71 +1,73 @@
 # Codex Desktop Rebuild
 
-Cross-platform Electron build for OpenAI Codex Desktop App.
+Кроссплатформенная сборка на Electron для настольного приложения OpenAI Codex.
 
-## Supported Platforms
+## Поддерживаемые платформы
 
-| Platform | Architecture | Status |
-|----------|--------------|--------|
-| macOS    | x64, arm64   | ✅     |
-| Windows  | x64          | ✅     |
-| Linux    | x64, arm64   | ✅     |
+| Платформа | Архитектура | Статус |
+| --------- | ----------- | ------ |
+| macOS     | x64, arm64  | ✅      |
+| Windows   | x64         | ✅      |
+| Linux     | x64, arm64  | ✅      |
 
-## Build
+## Сборка
 
 ```bash
-# Install dependencies
+# Установка зависимостей
 npm install
 
-# Build for current platform
+# Сборка для текущей платформы
 npm run build
 
-# Build for specific platform
+# Сборка для конкретной платформы
 npm run build:mac-x64
 npm run build:mac-arm64
 npm run build:win-x64
 npm run build:linux-x64
 npm run build:linux-arm64
 
-# Build all platforms
+# Сборка для всех платформ
 npm run build:all
 ```
 
-## Development
+## Разработка
 
 ```bash
 npm run dev
 ```
 
-## Project Structure
+## Структура проекта
 
 ```
 ├── src/
-│   ├── .vite/build/     # Main process (Electron)
-│   └── webview/         # Renderer (Frontend)
+│   ├── .vite/build/     # Основной процесс (Electron)
+│   └── webview/         # Рендерер (Frontend)
 ├── resources/
-│   ├── electron.icns    # App icon
-│   └── notification.wav # Sound
+│   ├── electron.icns    # Иконка приложения
+│   └── notification.wav # Звук уведомления
 ├── scripts/
 │   └── patch-copyright.js
-├── forge.config.js      # Electron Forge config
+├── forge.config.js      # Конфигурация Electron Forge
 └── package.json
 ```
 
 ## CI/CD
 
-GitHub Actions automatically builds on:
-- Push to `master`
-- Tag `v*` → Creates draft release
+GitHub Actions автоматически выполняет сборку при:
 
-## Credits
+* Push в ветку `master`
+* Создании тега `v*` → создаётся черновик релиза (draft release)
+
+## Благодарности
 
 **© OpenAI · Cometix Space**
 
-- [OpenAI Codex](https://github.com/openai/codex) - Original Codex CLI (Apache-2.0)
-- [Cometix Space](https://github.com/Haleclipse) - Cross-platform rebuild & [@cometix/codex](https://www.npmjs.com/package/@cometix/codex) binaries
-- [Electron Forge](https://www.electronforge.io/) - Build toolchain
+* [OpenAI Codex](https://github.com/openai/codex) — оригинальный Codex CLI (лицензия Apache-2.0)
+* [Cometix Space](https://github.com/Haleclipse) — кроссплатформенная переработка и бинарные файлы [@cometix/codex](https://www.npmjs.com/package/@cometix/codex)
+* [Electron Forge](https://www.electronforge.io/) — инструмент для сборки
 
-## License
+## Лицензия
 
-This project rebuilds the Codex Desktop app for cross-platform distribution.
-Original Codex CLI by OpenAI is licensed under Apache-2.0.
+Данный проект представляет собой кроссплатформенную пересборку настольного приложения Codex.
+
+Оригинальный Codex CLI от OpenAI распространяется по лицензии Apache-2.0.
