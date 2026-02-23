@@ -94,7 +94,9 @@ module.exports = {
       ProductName: "Codex",
     },
   },
-  rebuildConfig: {},
+  rebuildConfig: {
+    onlyModules: [],
+  },
   makers: [
     // macOS DMG
     {
